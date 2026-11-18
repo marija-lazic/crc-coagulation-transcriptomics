@@ -1,0 +1,36 @@
+package	version	evidence
+AnnotationDbi	1.74.0	validated session and installed DESCRIPTION
+BiocParallel	1.46.0	validated session and installed DESCRIPTION
+BiocVersion	3.23.1	installed DESCRIPTION
+DESeq2	1.52.0	validated session and installed DESCRIPTION
+Matrix	1.7-5	validated session and installed DESCRIPTION
+R.utils	2.13.0	validated session and installed DESCRIPTION
+RColorBrewer	1.1-3	validated session and installed DESCRIPTION
+RcppAnnoy	0.0.23	validated session and installed DESCRIPTION
+RSpectra	0.16-2	validated session and installed DESCRIPTION
+Seurat	5.5.1	validated session and installed DESCRIPTION
+SeuratObject	5.4.0	validated session and installed DESCRIPTION
+SummarizedExperiment	1.42.0	validated session and installed DESCRIPTION
+data.table	1.18.6.1	validated session and installed DESCRIPTION
+digest	0.6.39	validated session and installed DESCRIPTION
+dplyr	1.2.1	validated session and installed DESCRIPTION
+edgeR	4.10.5	validated session and installed DESCRIPTION
+fs	2.1.0	installed DESCRIPTION
+future	1.75.0	validated session and installed DESCRIPTION
+ggplot2	4.0.3	validated session and installed DESCRIPTION
+ggrepel	0.9.8	validated session and installed DESCRIPTION
+harmony	2.0.5	validated session and installed DESCRIPTION
+igraph	2.3.3	validated session and installed DESCRIPTION
+irlba	2.3.7	validated session and installed DESCRIPTION
+limma	3.68.5	validated session and installed DESCRIPTION
+openxlsx	4.2.9	validated session and installed DESCRIPTION
+org.Hs.eg.db	3.23.1	validated session and installed DESCRIPTION
+patchwork	1.3.2	validated session and installed DESCRIPTION
+pheatmap	1.0.13	installed DESCRIPTION
+png	0.1-9	validated session and installed DESCRIPTION
+readxl	1.5.0	validated session and installed DESCRIPTION
+statmod	1.5.2	validated session and installed DESCRIPTION
+uwot	0.2.5	validated session and installed DESCRIPTION
+writexl	2.0.1	validated session and installed DESCRIPTION
+gtable	0.3.6	installed version used for publication layout
+ragg	1.5.2	installed version used for publication PNG rendering
